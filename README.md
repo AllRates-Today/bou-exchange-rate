@@ -32,41 +32,59 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Bank of Uganda — 36 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-17 by Bank of Uganda — 54 rates. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | EUR | UGX | buy | 4639.94736 |
+| EUR | UGX | closing | 4622.164928 |
+| EUR | UGX | closing_buy | 4616.375595 |
+| EUR | UGX | closing_sell | 4627.954261 |
 | EUR | UGX | midday | 4669.600448 |
 | EUR | UGX | midday_buy | 4663.814496 |
 | EUR | UGX | midday_sell | 4675.3864 |
 | EUR | UGX | reference | 4645.722812 |
 | EUR | UGX | sell | 4651.498264 |
 | GBP | UGX | buy | 5547.517588 |
+| GBP | UGX | closing | 5510.711408 |
+| GBP | UGX | closing_buy | 5503.460742 |
+| GBP | UGX | closing_sell | 5517.962074 |
 | GBP | UGX | midday | 5577.421108 |
 | GBP | UGX | midday_buy | 5570.158704 |
 | GBP | UGX | midday_sell | 5584.683512 |
 | GBP | UGX | reference | 5554.990718 |
 | GBP | UGX | sell | 5562.463848 |
 | KES | UGX | buy | 33.291341 |
+| KES | UGX | closing | 33.077733 |
+| KES | UGX | closing_buy | 33.014023 |
+| KES | UGX | closing_sell | 33.141443 |
 | KES | UGX | midday | 33.457466 |
 | KES | UGX | midday_buy | 33.393489 |
 | KES | UGX | midday_sell | 33.521442 |
 | KES | UGX | reference | 33.355264 |
 | KES | UGX | sell | 33.419186 |
 | TZS | UGX | buy | 1.5684188 |
+| TZS | UGX | closing | 1.5547704 |
+| TZS | UGX | closing_buy | 1.539239 |
+| TZS | UGX | closing_sell | 1.5703018 |
 | TZS | UGX | midday | 1.573511 |
 | TZS | UGX | midday_buy | 1.5575277 |
 | TZS | UGX | midday_sell | 1.5894944 |
 | TZS | UGX | reference | 1.5817405 |
 | TZS | UGX | sell | 1.5950623 |
 | USD | UGX | buy | 4344.52 |
+| USD | UGX | closing | 4313.33 |
+| USD | UGX | closing_buy | 4308.33 |
+| USD | UGX | closing_sell | 4318.33 |
 | USD | UGX | midday | 4364.52 |
 | USD | UGX | midday_buy | 4359.52 |
 | USD | UGX | midday_sell | 4369.52 |
 | USD | UGX | reference | 4349.52 |
 | USD | UGX | sell | 4354.52 |
 | ZAR | UGX | buy | 245.53079 |
+| ZAR | UGX | closing | 243.96185 |
+| ZAR | UGX | closing_buy | 243.63973 |
+| ZAR | UGX | closing_sell | 244.28398 |
 | ZAR | UGX | midday | 246.82017 |
 | ZAR | UGX | midday_buy | 246.49135 |
 | ZAR | UGX | midday_sell | 247.14899 |
