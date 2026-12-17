@@ -32,64 +32,46 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-16 by Bank of Uganda — 54 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-17 by Bank of Uganda — 36 rates. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | UGX | buy | 4654.594031 |
-| EUR | UGX | closing | 4655.944434 |
-| EUR | UGX | closing_buy | 4649.939756 |
-| EUR | UGX | closing_sell | 4661.949112 |
-| EUR | UGX | midday | 4656.428765 |
-| EUR | UGX | midday_buy | 4650.636694 |
-| EUR | UGX | midday_sell | 4662.220836 |
-| EUR | UGX | reference | 4660.39796 |
-| EUR | UGX | sell | 4666.201889 |
-| GBP | UGX | buy | 5553.525777 |
-| GBP | UGX | closing | 5550.206746 |
-| GBP | UGX | closing_buy | 5542.304164 |
-| GBP | UGX | closing_sell | 5558.109328 |
-| GBP | UGX | midday | 5551.4279895 |
-| GBP | UGX | midday_buy | 5544.388883 |
-| GBP | UGX | midday_sell | 5558.467096 |
-| GBP | UGX | reference | 5560.5839205 |
-| GBP | UGX | sell | 5567.642064 |
-| KES | UGX | buy | 33.187519 |
-| KES | UGX | closing | 33.380863 |
-| KES | UGX | closing_buy | 33.316871 |
-| KES | UGX | closing_sell | 33.444854 |
-| KES | UGX | midday | 33.338868 |
-| KES | UGX | midday_buy | 33.262146 |
-| KES | UGX | midday_sell | 33.415591 |
-| KES | UGX | reference | 33.251313 |
-| KES | UGX | sell | 33.315107362 |
-| TZS | UGX | buy | 1.593489 |
-| TZS | UGX | closing | 1.6080153 |
-| TZS | UGX | closing_buy | 1.59725 |
-| TZS | UGX | closing_sell | 1.6187807 |
-| TZS | UGX | midday | 1.580355 |
-| TZS | UGX | midday_buy | 1.5670433213 |
-| TZS | UGX | midday_sell | 1.5936667 |
-| TZS | UGX | reference | 1.6042333 |
-| TZS | UGX | sell | 1.6149777 |
-| USD | UGX | buy | 4334.29 |
-| USD | UGX | closing | 4349.52 |
-| USD | UGX | closing_buy | 4344.52 |
-| USD | UGX | closing_sell | 4354.52 |
-| USD | UGX | midday | 4345.71 |
-| USD | UGX | midday_buy | 4340.71 |
-| USD | UGX | midday_sell | 4350.71 |
-| USD | UGX | reference | 4339.29 |
-| USD | UGX | sell | 4344.29 |
-| ZAR | UGX | buy | 245.36032 |
-| ZAR | UGX | closing | 245.97885 |
-| ZAR | UGX | closing_buy | 245.65435 |
-| ZAR | UGX | closing_sell | 246.30335 |
-| ZAR | UGX | midday | 245.5671 |
-| ZAR | UGX | midday_buy | 245.12567695 |
-| ZAR | UGX | midday_sell | 246.00853 |
-| ZAR | UGX | reference | 245.69002 |
-| ZAR | UGX | sell | 246.01972 |
+| EUR | UGX | buy | 4639.94736 |
+| EUR | UGX | midday | 4669.600448 |
+| EUR | UGX | midday_buy | 4663.814496 |
+| EUR | UGX | midday_sell | 4675.3864 |
+| EUR | UGX | reference | 4645.722812 |
+| EUR | UGX | sell | 4651.498264 |
+| GBP | UGX | buy | 5547.517588 |
+| GBP | UGX | midday | 5577.421108 |
+| GBP | UGX | midday_buy | 5570.158704 |
+| GBP | UGX | midday_sell | 5584.683512 |
+| GBP | UGX | reference | 5554.990718 |
+| GBP | UGX | sell | 5562.463848 |
+| KES | UGX | buy | 33.291341 |
+| KES | UGX | midday | 33.457466 |
+| KES | UGX | midday_buy | 33.393489 |
+| KES | UGX | midday_sell | 33.521442 |
+| KES | UGX | reference | 33.355264 |
+| KES | UGX | sell | 33.419186 |
+| TZS | UGX | buy | 1.5684188 |
+| TZS | UGX | midday | 1.573511 |
+| TZS | UGX | midday_buy | 1.5575277 |
+| TZS | UGX | midday_sell | 1.5894944 |
+| TZS | UGX | reference | 1.5817405 |
+| TZS | UGX | sell | 1.5950623 |
+| USD | UGX | buy | 4344.52 |
+| USD | UGX | midday | 4364.52 |
+| USD | UGX | midday_buy | 4359.52 |
+| USD | UGX | midday_sell | 4369.52 |
+| USD | UGX | reference | 4349.52 |
+| USD | UGX | sell | 4354.52 |
+| ZAR | UGX | buy | 245.53079 |
+| ZAR | UGX | midday | 246.82017 |
+| ZAR | UGX | midday_buy | 246.49135 |
+| ZAR | UGX | midday_sell | 247.14899 |
+| ZAR | UGX | reference | 245.86345 |
+| ZAR | UGX | sell | 246.19612 |
 
 </details>
 
