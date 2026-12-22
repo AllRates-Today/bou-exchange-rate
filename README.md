@@ -32,46 +32,28 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Bank of Uganda — 36 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by Bank of Uganda — 18 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | EUR | UGX | buy | 4615.568784 |
-| EUR | UGX | midday | 4626.860705 |
-| EUR | UGX | midday_buy | 4621.080586 |
-| EUR | UGX | midday_sell | 4632.640824 |
-| EUR | UGX | reference | 4621.343332 |
-| EUR | UGX | sell | 4627.11788 |
-| GBP | UGX | buy | 5520.709344 |
-| GBP | UGX | midday | 5528.6552605 |
-| GBP | UGX | midday_buy | 5521.616582 |
-| GBP | UGX | midday_sell | 5535.693939 |
-| GBP | UGX | reference | 5527.747916 |
-| GBP | UGX | sell | 5534.786488 |
-| KES | UGX | buy | 33.132515 |
-| KES | UGX | midday | 33.189078 |
-| KES | UGX | midday_buy | 33.125259 |
-| KES | UGX | midday_sell | 33.252898 |
-| KES | UGX | reference | 33.196365 |
-| KES | UGX | sell | 33.260215 |
-| TZS | UGX | buy | 1.5430286 |
-| TZS | UGX | midday | 1.5535309 |
-| TZS | UGX | midday_buy | 1.53779 |
-| TZS | UGX | midday_sell | 1.5692717 |
-| TZS | UGX | reference | 1.5588743 |
+| EUR | UGX | reference | 4621.126808 |
+| EUR | UGX | sell | 4626.684832 |
+| GBP | UGX | buy | 5510.340192 |
+| GBP | UGX | reference | 5518.449384 |
+| GBP | UGX | sell | 5526.558576 |
+| KES | UGX | buy | 33.069116 |
+| KES | UGX | reference | 33.158282 |
+| KES | UGX | sell | 33.247447 |
+| TZS | UGX | buy | 1.5380847 |
+| TZS | UGX | reference | 1.5564024 |
 | TZS | UGX | sell | 1.57472 |
 | USD | UGX | buy | 4320.48 |
-| USD | UGX | midday | 4326.19 |
-| USD | UGX | midday_buy | 4321.19 |
-| USD | UGX | midday_sell | 4331.19 |
 | USD | UGX | reference | 4325.48 |
 | USD | UGX | sell | 4330.48 |
-| ZAR | UGX | buy | 243.37853 |
-| ZAR | UGX | midday | 243.90426857 |
-| ZAR | UGX | midday_buy | 243.58044 |
-| ZAR | UGX | midday_sell | 244.2281 |
-| ZAR | UGX | reference | 243.73168 |
-| ZAR | UGX | sell | 244.08484 |
+| ZAR | UGX | buy | 243.69701 |
+| ZAR | UGX | reference | 244.039 |
+| ZAR | UGX | sell | 244.38099 |
 
 </details>
 
