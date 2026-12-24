@@ -32,28 +32,28 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Bank of Uganda — 18 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-24 by Bank of Uganda — 18 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | UGX | buy | 4678.72466 |
-| EUR | UGX | reference | 4684.3552075 |
-| EUR | UGX | sell | 4689.985755 |
-| GBP | UGX | buy | 5511.80382 |
-| GBP | UGX | reference | 5569.28703 |
-| GBP | UGX | sell | 5626.77024 |
-| KES | UGX | buy | 33.13612 |
-| KES | UGX | reference | 33.225559816 |
-| KES | UGX | sell | 33.315 |
-| TZS | UGX | buy | 1.5327953 |
-| TZS | UGX | reference | 1.5484399 |
-| TZS | UGX | sell | 1.5640845 |
-| USD | UGX | buy | 4320.95 |
-| USD | UGX | reference | 4325.95 |
-| USD | UGX | sell | 4330.95 |
-| ZAR | UGX | buy | 241.79233933 |
-| ZAR | UGX | reference | 242.11283 |
-| ZAR | UGX | sell | 242.43332 |
+| EUR | UGX | buy | 4618.110425 |
+| EUR | UGX | reference | 4624.1027325 |
+| EUR | UGX | sell | 4630.09504 |
+| GBP | UGX | buy | 5517.961235 |
+| GBP | UGX | reference | 5525.4277475 |
+| GBP | UGX | sell | 5532.89426 |
+| KES | UGX | buy | 33.081133 |
+| KES | UGX | reference | 33.170317 |
+| KES | UGX | sell | 33.259501 |
+| TZS | UGX | buy | 1.5272261 |
+| TZS | UGX | reference | 1.5399661208 |
+| TZS | UGX | sell | 1.5527061 |
+| USD | UGX | buy | 4322.05 |
+| USD | UGX | reference | 4327.05 |
+| USD | UGX | sell | 4332.05 |
+| ZAR | UGX | buy | 243.53007 |
+| ZAR | UGX | reference | 243.87235 |
+| ZAR | UGX | sell | 244.21463 |
 
 </details>
 
